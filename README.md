@@ -4,9 +4,9 @@
 An end-to-end exploratory and business analysis of Zudio retail sales data using **MySQL**. This project covers schema design, data cleaning, and 7 core business problem statements to evaluate store profitability, product demand, seasonal trends, customer retention, and store operational efficiency.
 
 ## Repository Structure
-* **`01_schema_and_cleaning.sql`** – Database creation, schema setup, floating-point rounding standardization, column pruning, and null-value validation.
-* **`02_sales_and_product_analysis.sql`** – Store performance comparison (Owned vs. Rented, State-level), product category profitability, price vs. quantity trends, and monthly seasonality.
-* **`03_customer_and_operations_analysis.sql`** – Customer segmentation (Repeat vs. One-time buyers), Average Order Value (AOV), parking/operating hours impact, space efficiency (revenue per sq. ft.), and manager/security benchmarks.
+* **Schema_and_cleaning.sql** – Database creation, schema setup, floating-point rounding standardization, column pruning, and null-value validation.
+* **Sales_and_product_analysis.sql** – Store performance comparison (Owned vs. Rented, State-level), product category profitability, price vs. quantity trends, and monthly seasonality.
+* **Customer_and_operations_analysis.sql** – Customer segmentation (Repeat vs. One-time buyers), Average Order Value (AOV), parking/operating hours impact, space efficiency (revenue per sq. ft.), and manager/security benchmarks.
 
 ## Business Problems Solved
 1. **Store Performance Optimization:** Compared revenue and profit across store numbers, states, and store ownership types (**Owned vs. Rented**) to identify top and underperforming locations.
